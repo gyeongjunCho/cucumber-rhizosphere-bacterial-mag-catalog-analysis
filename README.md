@@ -8,7 +8,9 @@ Genome assembly, MAG recovery, genome-quality assessment, and taxonomic classifi
 
 The data files used by the scripts in this repository are available from Zenodo:
 
-**DOI: [10.5281/zenodo.22077545](https://doi.org/10.5281/zenodo.22077545)**
+**Dataset version:** v1.0.1  
+**Version DOI:** [10.5281/zenodo.23877132](https://doi.org/10.5281/zenodo.23877132)  
+**Concept DOI:** [10.5281/zenodo.22077544](https://doi.org/10.5281/zenodo.22077544)
 
 The Zenodo deposition includes:
 
@@ -17,9 +19,10 @@ The Zenodo deposition includes:
 - metadata for the 6,505 primary MAGs;
 - the sample-resolved primary MAG FASTA archive;
 - MIMAG quality-assessment results;
-- ANI95 cluster membership and cluster summaries;
-- metadata for the 4,032 ANI95 representative MAGs; and
-- the ANI95 representative MAG FASTA archive.
+- ANI95 cluster membership and cluster summaries; and
+- metadata for the 4,032 ANI95 representative MAGs.
+
+Representative MAG sequences can be retrieved from the complete primary MAG FASTA archive using the corresponding representative MAG identifiers.
 
 See the Zenodo `README.md` for the complete description of each deposited file.
 
@@ -191,7 +194,7 @@ The sample-level `HiFi_MAG.summary.txt` files provide completeness, contaminatio
 sum(contigLen × totalAvgDepth) / sum(contigLen)
 ```
 
-The script also reads NCBI `genome-info-*.tsv` files containing `sample_name` and `genome_acc` to add GenBank accessions to the final table. MAGs without an assigned accession are recorded as `NA`.
+The script also reads NCBI `genome-info-*.tsv` files containing `sample_name` and `genome_acc` to add GenBank accessions to the final table. In the released metadata table, the accession field is left blank for MAGs without an assigned GenBank accession.
 
 Example:
 
@@ -361,7 +364,8 @@ The upstream genome assembly, binning, genome-quality assessment, and taxonomic-
 
 ## Related resources
 
-- **Zenodo dataset:** 10.5281/zenodo.22077545
+- **Zenodo dataset (v1.0.1):** 10.5281/zenodo.23877132
+- **Zenodo concept DOI:** 10.5281/zenodo.22077544
 - **NCBI BioProject:** PRJNA1272261
 - **Associated article:** *Scientific Data* Data Descriptor (citation to be added after publication)
 
@@ -371,7 +375,7 @@ If you use the MAG catalogue or derived data products, please cite the Zenodo da
 
 For the deposited dataset:
 
-> Cho, G. *Cucumber rhizosphere bacterial MAG catalogue from coastal plant-habitat soil amendments*. Zenodo (2026). https://doi.org/10.5281/zenodo.22077545
+> Cho, G. *Cucumber rhizosphere bacterial MAG catalogue from coastal plant-habitat soil amendments*. Zenodo (2026). https://doi.org/10.5281/zenodo.23877132
 
 The final article citation will be added here after publication.
 
@@ -383,5 +387,5 @@ The figure asset in `fig1_asset/` is licensed under the Creative Commons Attribu
 
 The associated MAG catalogue and derived data products are distributed separately through Zenodo under CC BY 4.0:
 
-https://doi.org/10.5281/zenodo.22077545
+https://doi.org/10.5281/zenodo.23877132
 

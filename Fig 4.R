@@ -93,7 +93,7 @@ stopifnot(
   nrow(mag) == 6505,
   !anyDuplicated(mag$mag_id),
   sum(mag$Operational_HQ) == 4049,
-  sum(mag$GenBank) == 4031,
+  sum(mag$GenBank) == 4032,
   sum(mag$MIMAG_HQ) == 3659
 )
 

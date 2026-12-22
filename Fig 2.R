@@ -94,7 +94,7 @@ stopifnot(
   set_summary$Primary == 6505,
   set_summary$Operational_HQ == 4049,
   set_summary$MIMAG_HQ == 3659,
-  set_summary$GenBank == 4031,
+  set_summary$GenBank == 4032,
   set_summary$ANI95_rep == 4032
 )
 

@@ -155,10 +155,10 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--expected-accessions",
         type=int,
-        default=4031,
+        default=4032,
         help=(
             "Expected number of MAGs with NCBI accessions. "
-            "Default: 4031. Set to 0 to disable this check."
+            "Default: 4032. Set to 0 to disable this check."
         ),
     )
     return parser.parse_args()
