@@ -42,10 +42,19 @@ p1a <- ggplot() +
     colour = "grey25",
     linewidth = 0.35
   ) +
-
+  
+  annotate(
+    "rect",
+    xmin = 125.7, xmax = 130.0,
+    ymin = 34.3, ymax = 36.5,
+    fill = "white",
+    alpha = 0.5,
+    colour = NA
+  ) +
+  
   annotate(
     "text",
-    x = 127.6,
+    x = 128,
     y = 36.0,
     label = "South Korea",
     size = 6,
