@@ -90,10 +90,11 @@ ft <- flextable(tab1) %>%
 note <- paste0(
   "Source-soil coordinates refer to the original coastal plant-habitat ",
   "sampling locations. All cucumber experiments were conducted at ",
-  "35.83° N, 127.04° E using Cucumis sativus cv. Baekdadagi. ",
+  "35.828° N, 127.043° E using Cucumis sativus cv. Baekdadagi. ",
   "Rhizosphere samples were collected on 3 June 2024, 20 days after sowing. ",
-  "Thirty plants were pooled per treatment to generate one composite ",
-  "rhizosphere sample. Each sample was sequenced on the PacBio Revio ",
+  "Of the 30 plants per treatment, the 14 perimeter plants were excluded. ",
+  "Rhizosphere material from the 16 central plants was pooled to form ",
+  "one composite sample per treatment. Each sample was sequenced on the PacBio Revio ",
   "platform using two SMRT Cells."
 )
 
